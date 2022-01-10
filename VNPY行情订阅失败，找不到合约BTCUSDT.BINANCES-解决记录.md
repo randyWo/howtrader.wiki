@@ -2,7 +2,7 @@
 
 
 ```
-2022-01-10 10:45:15,861  INFO: double_ma_strategy: **行情订阅失败，找不到合约BTCUSDT.BINANCES**
+2022-01-10 10:45:15,861  INFO: double_ma_strategy: 行情订阅失败，找不到合约BTCUSDT.BINANCES
 2022-01-10 10:45:15,861  INFO: double_ma_strategy初始化完成
 2022-01-10 10:45:25,856  INFO: double_ma_strategy: 策略启动
 ```
